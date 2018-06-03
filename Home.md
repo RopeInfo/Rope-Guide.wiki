@@ -1,4 +1,5 @@
 Rope For Beginners! And other Resources:
+
 1.)	**SAFETY SHEET**: https://crash-restraint.com/blog/files/advice.pdf
 This is *the* go-to I have. If you’ve got FAQs for Rope, check this. Once you’ve checked that, check this link for more in-depth safety: https://crash-restraint.com/ties/1
 
