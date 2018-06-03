@@ -43,8 +43,9 @@ Looking to buy some rope? Lovely! Here’s some info on the different types of r
 Should you have more shops, please let me know through Discord.
 
 **Rope Types:**
-Jute: Will likely last you around a year to two, depending on how well you take care of it. It costs as much as Hemp but looks nicer, holds better and tends to be slightly rougher.
 
-Hemp: Will likely last you anywhere from two years to a decade. Like Jute, but looks a bit blander, and tends to be rougher to work with. Both are still quite rough.
+**Jute**: Will likely last you around a year to two, depending on how well you take care of it. It can last longer, but be prepared to put in some effort to take care! It costs as much as Hemp but looks nicer, holds better and tends to be slightly rougher.
 
-Cotton: Soft, cheap, and stretches. Overall usually a beginner's choice in rope materials.
+**Hemp**: Will likely last you anywhere from two years to a (or multiple) decades. Like Jute, but looks a bit blander, and tends to be rougher to work with. Both are still quite rough.
+
+**Cotton**: Soft, cheap, and stretches. Overall usually a beginner's choice in rope materials.
