@@ -49,3 +49,6 @@ Should you have more shops, please let me know through Discord.
 **Hemp**: Will likely last you anywhere from two years to a (or multiple) decades. Like Jute, but looks a bit blander, and tends to be rougher to work with. Both are still quite rough.
 
 **Cotton**: Soft, cheap, and stretches. Overall usually a beginner's choice in rope materials.
+
+**Nerve Paths**:
+![](https://cdn.discordapp.com/attachments/257027621412536320/444144231448182789/nerves-os.png)
