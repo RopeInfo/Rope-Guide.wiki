@@ -37,6 +37,7 @@ Title says it all.
 List of links for various beginner materials. They’ve got all kinds of things ranging from tutorials to FAQs to some of the mentality behind rope.
 
 Rope Shops around the World
+
 Looking to buy some rope? Lovely! Here’s some info on the different types of rope, or check out this link for more detailed info: https://crash-restraint.com/ties/3
 
 Should you have more shops, please let me know through Discord.
