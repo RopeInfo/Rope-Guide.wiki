@@ -17,7 +17,7 @@ Soft, artistic, and cheap. It’s very stretchy and gives a tied up person room 
 ### **Nylon**: 
 The cheapest of the bunch – if you don’t know if you’ll like rope or not, get this to try it out. Your knots won’t hold very well, you’ll have very little friction and the rope isn’t rough. Good to start with.
 
-**Make Your Own**: Belsthar's made their own rope, and posted a helpful guide of sorts at this link: https://imgur.com/a/03RE3
+### **Make Your Own**: Belsthar's made their own rope, and posted a helpful guide of sorts at this link: https://imgur.com/a/03RE3
 
 ![](https://i.imgur.com/GlhRdQv.jpg)
 
