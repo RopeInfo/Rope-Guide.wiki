@@ -1,17 +1,21 @@
-#**Rope Shops around the World**
+# **Rope Shops around the World**
 
 Looking to buy some rope? Lovely! Here’s some info on the different types of rope, or check out this link for more detailed info: https://crash-restraint.com/ties/3
 
 
 Should you have more shops, please check the homepage for who to send a message to!
 
-### **Jute**: Will likely last you around a year to two, depending on how well you take care of it. It can last longer, but be prepared to put in some effort to take care! It costs as much as Hemp but looks nicer, holds better and tends to be slightly rougher.
+### **Jute**: 
+Will likely last you around a year to two, depending on how well you take care of it. It can last longer, but be prepared to put in some effort to take care! It costs as much as Hemp but looks nicer, holds better and tends to be slightly rougher.
 
-### **Hemp**: Will likely last you anywhere from two years to a decade. Like Jute, but looks a bit blander, and tends to be rougher to work with. Both are still quite rough.
+### **Hemp**: 
+Will likely last you anywhere from two years to a decade. Like Jute, but looks a bit blander, and tends to be rougher to work with. Both are still quite rough.
 
-### **Cotton**: Soft, artistic, and cheap. It’s very stretchy and gives a tied up person room to move even if done well. It can be quite nice for artistic shots. 
+### **Cotton**: 
+Soft, artistic, and cheap. It’s very stretchy and gives a tied up person room to move even if done well. It can be quite nice for artistic shots. 
 
-**Nylon**: The cheapest of the bunch – if you don’t know if you’ll like rope or not, get this to try it out. Your knots won’t hold very well, you’ll have very little friction and the rope isn’t rough. Good to start with.
+### **Nylon**: 
+The cheapest of the bunch – if you don’t know if you’ll like rope or not, get this to try it out. Your knots won’t hold very well, you’ll have very little friction and the rope isn’t rough. Good to start with.
 
 **Make Your Own**: Belsthar's made their own rope, and posted a helpful guide of sorts at this link: https://imgur.com/a/03RE3
 
