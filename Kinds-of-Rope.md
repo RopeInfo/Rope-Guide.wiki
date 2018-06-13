@@ -1,3 +1,5 @@
+Here’s some info on the different types of rope, or check out this link for more detailed info: https://crash-restraint.com/ties/3
+
 ### **Jute**: 
 Will likely last you around a year to two, depending on how well you take care of it. It can last longer, but be prepared to put in some effort to take care! It costs as much as Hemp but looks nicer, holds better and tends to be slightly rougher.
 
