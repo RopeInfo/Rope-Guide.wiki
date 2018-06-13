@@ -1,12 +1,9 @@
 # **Rope Shops around the World**
 
-Looking to buy some rope? Lovely! Here’s some info on the different types of rope, or check out this link for more detailed info: https://crash-restraint.com/ties/3
-
-
+Looking to buy some rope? Lovely! There's some linked shops below. There's also a page to the right on what kinds of rope feel like what!
 Should you have more shops, please check the homepage for who to send a message to!
 
-
-**International / Etsy:**
+### **International / Etsy:**
 
 MyNawashi: https://www.etsy.com/shop/MyNawashi
 
@@ -16,7 +13,7 @@ Jade Rope: http://www.jaderope.com/
 
 Erin Houdini Rope: http://www.erinhoudini.com/
 
-**NA:**
+### **NA:**
 
 Twisted Monk: https://www.twistedmonk.com/
 
@@ -26,13 +23,13 @@ Renaissance Rope: http://www.renaissancerope.com/
 
 Turkey Foot: http://www.turkeyfootllc.com/Hemproducts.html
 
-**EU:**
+### **EU:**
 
 BindMe: http://www.bindme.nl/wp/
 
 MMHJute: https://www.etsy.com/uk/shop/MMHJute
 
-**UK:**
+### **UK:**
 
 Esinem Rope: http://stores.ebay.co.uk/ESINEM-Rope
 
@@ -42,3 +39,8 @@ Beautiful Bondage: http://www.beautifulbondage.net/store/
 
 **Other:**
 <Title>: https://fetlife.com/users/796639/posts/1795461
+
+### **Make Your Own**: 
+Belsthar's made their own rope, and posted a helpful guide of sorts at this link: https://imgur.com/a/03RE3
+
+![](https://i.imgur.com/GlhRdQv.jpg)
