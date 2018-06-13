@@ -1,7 +1,6 @@
 # So you want to learn how to do rope? That's excellent news! There's a nice variety of resources out there that allow you to learn all about it. Now, let's get down to business:
 
-### Safety Sheets:
-https://crash-restraint.com/blog/files/advice.pdf
+### Safety Sheets: https://crash-restraint.com/blog/files/advice.pdf
 This is *the* go-to I have. Safety is literally always the number one priority in rope. If you think not, then rope is not for you. If you’ve got FAQs for Rope, check this. Once you’ve checked that, check this link for more in-depth safety: https://crash-restraint.com/ties/1
 
 ### **Crash Restraint**: https://crash-restraint.com/ 
