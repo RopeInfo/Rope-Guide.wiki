@@ -37,9 +37,13 @@ List of links for various beginner materials. They’ve got all kinds of things 
 
 A tumblr page with various image-based guides that explain how you can do Shibari. They have some text as well, but are no longer an active blog.
 
-Rope Shops around the World
+### **MiShibari**: https://vimeo.com/mishibari
 
-Looking to buy some rope? Lovely! Here’s some info on the different types of rope, or check out this link for more detailed info: https://crash-restraint.com/ties/3
+A German vimeo that shares info on various ties, rope and other different ways of playing with rope. The videos are in German, and but are quite useful visually. Bonus points if you speak German.
+
+
+
+
 
 Should you have more shops, please let me know through Discord.
 
