@@ -41,9 +41,10 @@ A tumblr page with various image-based guides that explain how you can do Shibar
 
 A German vimeo that shares info on various ties, rope and other different ways of playing with rope. The videos are in German, and but are quite useful visually. Bonus points if you speak German.
 
+### **RVA Rope**: https://rvarope.com/lesson/circulation-and-nerves/
+### And **Rope Study**: https://ropestudy.com/
 
-
-
+RVA Rope and Rope study are both similar to CrashRestraint in that they offer course-esque modules that build you up from scratch and teach you how to play with Rope. Very solid if you're a beginner. 
 
 Should you have more shops, please let me know through Discord.
 
