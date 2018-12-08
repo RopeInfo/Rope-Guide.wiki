@@ -12,9 +12,6 @@ A course on how rope works and what you should keep in mind when tying. It’s m
 ### **The Duchy**: http://www.theduchy.com/home.shtml
 Think of this as a full-on Rope bondage tutorial site. Want to learn ties? Look here.
 
-### **De Giotto Rope**: https://www.youtube.com/channel/UCC9Mo6FkDm1WFNzoEnUj2yA
-Learn ties through video. Usually explaining why they do things too.
-
 ### **Innovative Fiber Arts**: https://www.youtube.com/channel/UCf52ZC05qW12c7UTdI7XiOA
 Same. Some interesting ties I haven’t seen elsewhere.
 
