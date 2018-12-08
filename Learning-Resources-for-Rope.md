@@ -33,6 +33,10 @@ Title says it all.
 ### **Rope Connections**: http://www.ropeconnections.com/
 List of links for various beginner materials. They’ve got all kinds of things ranging from tutorials to FAQs to some of the mentality behind rope.
 
+### **How to Shibari**: http://howtoshibari.tumblr.com/
+
+A tumblr page with various image-based guides that explain how you can do Shibari. They have some text as well, but are no longer an active blog.
+
 Rope Shops around the World
 
 Looking to buy some rope? Lovely! Here’s some info on the different types of rope, or check out this link for more detailed info: https://crash-restraint.com/ties/3
