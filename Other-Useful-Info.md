@@ -4,3 +4,8 @@
 * Aftercare
 * Headspace and how to treat your sub or dom (Both need looking after!)
 * Lifestyle versus BDSM
+
+Uncategorized:
+https://www.offthecuffs.org/
+https://limitsunleashed.com/2015/08/25/primal-in-play-and-being/
+http://ironwynch.com/scrolls/2014/02/what-is-the-primal-fetish/
