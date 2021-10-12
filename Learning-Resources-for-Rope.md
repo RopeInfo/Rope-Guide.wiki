@@ -6,6 +6,12 @@ This is *the* go-to I have. Safety is literally always the number one priority i
 ### **Crash Restraint**: https://crash-restraint.com/ 
 The safety info on this site really covers just about everything you should really get to know before you get started on rop. In the top Bar, Click Ties. A lot of basic stuff and the video tutorials are on point. In-progress site.
 
+### **Shibari Study**: https://shibaristudy.com/catalog
+Recommended to me by a close friend, this website covers a large chunk of videos covering Shibari!
+
+### **Studio Kokoro**: https://studiokokoro.co.uk/
+Closed right now, but I'll try and edit this whenever it's back up!
+
 ### **ESINEM**: http://www.shibariclasses.com/p/shibari_1_safety
 A course on how rope works and what you should keep in mind when tying. It’s mostly to do with safety, but it does a great job of introducing you to some of the core concepts of rope.
 
