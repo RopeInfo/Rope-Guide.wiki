@@ -9,6 +9,9 @@ The safety info on this site really covers just about everything you should real
 ### **Shibari Study**: https://shibaristudy.com/catalog
 Recommended to me by a close friend, this website covers a large chunk of videos covering Shibari!
 
+### **BelleCorde**: https://bellecorde.com/instructional-videos-1
+Recommended to me by a close friend, this website covers a large chunk of videos covering Shibari! And honestly, looks like it provides an excellent base for new people entering rope.
+
 ### **Studio Kokoro**: https://studiokokoro.co.uk/
 Closed right now, but I'll try and edit this whenever it's back up!
 
