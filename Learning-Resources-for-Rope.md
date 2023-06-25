@@ -18,7 +18,7 @@ Closed right now, but I'll try and edit this whenever it's back up!
 ### **ESINEM**: http://www.shibariclasses.com/p/shibari_1_safety
 A course on how rope works and what you should keep in mind when tying. It’s mostly to do with safety, but it does a great job of introducing you to some of the core concepts of rope.
 
-### **The Duchy**: http://www.theduchy.com/home.shtml
+### **The Duchy**: https://www.theduchy.com/
 Think of this as a full-on Rope bondage tutorial site. Want to learn ties? Look here.
 
 ### **Innovative Fiber Arts**: https://www.youtube.com/channel/UCf52ZC05qW12c7UTdI7XiOA
