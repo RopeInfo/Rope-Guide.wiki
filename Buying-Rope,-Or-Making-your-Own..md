@@ -7,11 +7,7 @@ Should you have more shops, please check the homepage for who to send a message 
 
 MyNawashi: https://www.etsy.com/shop/MyNawashi
 
-DreXrope: https://www.etsy.com/shop/DreXrope
-
-Jade Rope: http://www.jaderope.com/
-
-Erin Houdini Rope: http://www.erinhoudini.com/
+Jade Rope - Their website unfortunately doesn't exist anymore, but I've left it up due to their beautiful instagram, which people might want to use for inspiration: https://www.instagram.com/jaderope/?hl=en
 
 ### **NA:**
 
