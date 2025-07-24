@@ -13,11 +13,7 @@ Jade Rope - Their website unfortunately doesn't exist anymore, but I've left it 
 
 Twisted Monk: https://www.twistedmonk.com/
 
-Mocojute: http://www.mocojute.com/
-
-Renaissance Rope: http://www.renaissancerope.com/
-
-Turkey Foot: http://www.turkeyfootllc.com/Hemproducts.html
+Mocojute - Their website unfortunately doesn't exist anymore, but they made a tutorial series on making rope here: https://www.kinkacademy.com/instructor/m0co/
 
 ### **EU:**
 
